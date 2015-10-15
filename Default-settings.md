@@ -1,7 +1,8 @@
 # Default settings
 
-* Default settings of extension is available on page HOME/civicrm/bsd/settings
-* Parameters:
+Default settings of extension is available on page HOME/civicrm/bsd/settings.
+
+## Parameters:
   * Opt-in
     * Yes | No
   * Default group Id
